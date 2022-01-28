@@ -24,7 +24,7 @@ At this point you will see a toolbar at bottom, having buttons to show...
 
 ![Upgradable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
 
-### Quests that be delete
+### Quests for removal
 ![Removable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/delete_scenarios.png)
 
 Each of this screens have same layout:
