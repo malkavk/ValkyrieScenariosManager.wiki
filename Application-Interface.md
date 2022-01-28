@@ -14,15 +14,17 @@ After that a *loading* screen appears, while the application downloads some info
 
 Having the online data, the application will proceed to main screen. 
 
-At this point you will a toolbar at bottom, having buttons to show...
+At this point you will see a toolbar at bottom, having buttons to show...
 
-New quests
+### New quests
+
 ![New Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/new_scenarios.png)
 
-Quests with available updates
+###Quests with available updates
+
 ![Upgradable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
 
-Quests that be delete
+### Quests that be delete
 ![Removable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
 
 Each of this screens have same layout:
