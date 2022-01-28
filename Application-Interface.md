@@ -37,6 +37,8 @@ Each of this screens have same layout:
 
 To select a quest, just click on it.
 
+Quests for removal are quests that you don't want anymore. After remove a quests it will appear again as available for download. 
+
 ## 2. Batch Operation
 
 Last screen displays how many items are select for each type of operation and a button.
@@ -48,3 +50,5 @@ Clicking this button, all interface elements stop working while downloads and re
 After all operations are done data about is reloaded.
 
 The only rule about these operations is that when a quest is marked for update, its removal is ignored.
+
+Sometimes because some download error (for example) a quest may not be downloaded. In these cases all operations canceled and the application will reload everything.
