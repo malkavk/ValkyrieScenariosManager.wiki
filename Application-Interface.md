@@ -16,8 +16,33 @@ Having the online data, the application will proceed to main screen.
 
 At this point you will a toolbar at bottom, having buttons to show...
 
+New quests
 ![New Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/new_scenarios.png)
 
+Quests with available updates
+![Upgradable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
 
+Quests that be delete
+![Removable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
+
+Each of this screens have same layout:
+
+- On top-left corner displays amount of marked quests for that operation and total available;
+- On top-right corner there is an icon that indicates if none, some or all quests of that type are marked. Click this icon will select all or none quest;
+- A list of quests. For each quest there are two elements:
+    - Quest icon at left (that is download while application is in use)
+    - A button with quest name on default quest language
+
+To select a quest, just click on it.
 
 ## Batch Operation
+
+Last screen displays how many items are select for each type of operation and a button.
+
+![Execute screen](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/execute.png)
+
+Clicking this button, all interface elements stop working while downloads and removals are executed.
+
+After all operations are done data about is reloaded.
+
+The only rule about these operations is that when a quest is marked for update, its removal is ignored.
