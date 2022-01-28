@@ -10,7 +10,7 @@ First screen asks you which game you want to manage (MoM or D2E).
 
 After that a *loading* screen appears, while the application downloads some information from Valkyrie site.
 
-## 2. Quest Selection
+## 2. Quests Selection
 
 Having the online data, the application will proceed to main screen. 
 
@@ -20,7 +20,7 @@ At this point you will see a toolbar at bottom, having buttons to show...
 
 ![New Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/new_scenarios.png)
 
-###Quests with available updates
+### Quests with available updates
 
 ![Upgradable Quests](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/update_scenarios.png)
 
@@ -37,7 +37,7 @@ Each of this screens have same layout:
 
 To select a quest, just click on it.
 
-## Batch Operation
+## 2. Batch Operation
 
 Last screen displays how many items are select for each type of operation and a button.
 
