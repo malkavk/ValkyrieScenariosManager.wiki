@@ -8,7 +8,7 @@ First screen asks you which you want to manage (MoM or D2E).
 
 ![Game Selection](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/game_selection.png)
 
-After that a *loading* screen you appears, while the application downloads some information from Valkyrie site.
+After that a *loading* screen appears, while the application downloads some information from Valkyrie site.
 
 ## 2. Quest Selection
 
