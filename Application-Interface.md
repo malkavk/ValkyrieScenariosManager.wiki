@@ -4,7 +4,7 @@ The application interface is very simple and some clicks will do everything.
 
 ## 1. Game Selection
 
-First screen asks you which you want to manage (MoM or D2E).
+First screen asks you which game you want to manage (MoM or D2E).
 
 ![Game Selection](https://github.com/malkavk/ValkyrieScenariosManager/blob/main/resources/game_selection.png)
 
