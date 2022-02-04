@@ -50,5 +50,3 @@ Clicking this button, all interface elements stop working while downloads and re
 After all operations are done data about quests are reloaded.
 
 The only rule about these operations is that when a quest is marked for update its removal is ignored.
-
-**OBSERVATION:** Sometimes because some download error (for example) a quest may not be downloaded. In these cases all operations canceled and the application will reload every data and interface component.
